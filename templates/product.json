@@ -1,0 +1,174 @@
+{
+  "sections": {
+    "1638995507af787164": {
+      "type": "product__main",
+      "blocks": {
+        "853ae7f0-85c9-45dc-8326-6e4044bcf5e5": {
+          "type": "title",
+          "settings": {
+            "content": "<p>✔ 100% satisfaction guarantee</p><p>✔ Made locally in Canada</p>",
+            "spacing_top": 20,
+            "spacing_bottom": 10,
+            "color_scheme": "color__bg-transparent",
+            "color_border": "color__border-divider-1",
+            "style_border": "",
+            "position": "right",
+            "savings_badge": "none",
+            "enable_badges": true,
+            "enable_type": false,
+            "enable_vendor": false,
+            "enable_sku": false
+          }
+        },
+        "62c29cd6-a0b5-4f8b-86c0-a48660869d22": {
+          "type": "price",
+          "settings": {
+            "spacing_top": 0,
+            "spacing_bottom": 10,
+            "color_scheme": "color__bg-transparent",
+            "color_border": "color__border-divider-1",
+            "style_border": "border--b-width",
+            "position": "right"
+          }
+        },
+        "options_aR9LwQ": {
+          "type": "options",
+          "settings": {
+            "spacing_top": 20,
+            "spacing_bottom": 0,
+            "color_scheme": "color__bg-transparent",
+            "color_border": "color__border-divider-1",
+            "style_border": "",
+            "position": "right"
+          }
+        },
+        "add_NtYMdg": {
+          "type": "add",
+          "settings": {
+            "content": "",
+            "spacing_top": 20,
+            "spacing_bottom": 20,
+            "color_scheme": "color__bg-transparent",
+            "color_border": "color__border-divider-1",
+            "color_button": "btn",
+            "style_border": "border--b-width",
+            "position": "right",
+            "enable_quantity": false,
+            "enable_dynamic_checkout": true,
+            "enable_gift_card_recipient": false
+          }
+        },
+        "123fd04c-91f3-4248-a65a-614e2f64fdeb": {
+          "type": "description",
+          "settings": {
+            "spacing_top": 20,
+            "spacing_bottom": 20,
+            "color_scheme": "btn--plain",
+            "color_border": "color__border-divider-1",
+            "style_border": "",
+            "position": "right",
+            "layout_x_alignment": "left",
+            "enable_accordion": false,
+            "enable_open": true
+          }
+        },
+        "pickup_MN8xAw": {
+          "type": "pickup",
+          "settings": {
+            "spacing_top": 20,
+            "spacing_bottom": 20,
+            "color_scheme": "color__bg-transparent",
+            "color_border": "color__border-divider-1",
+            "style_border": "",
+            "position": "right"
+          }
+        },
+        "table_YKc7BL": {
+          "type": "table",
+          "settings": {
+            "spacing_top": 10,
+            "spacing_bottom": 10,
+            "color_border": "color__border-divider-1",
+            "style_border": ""
+          }
+        }
+      },
+      "block_order": [
+        "853ae7f0-85c9-45dc-8326-6e4044bcf5e5",
+        "62c29cd6-a0b5-4f8b-86c0-a48660869d22",
+        "options_aR9LwQ",
+        "add_NtYMdg",
+        "123fd04c-91f3-4248-a65a-614e2f64fdeb",
+        "pickup_MN8xAw",
+        "table_YKc7BL"
+      ],
+      "settings": {
+        "enable_default_variant": true,
+        "enable_default_plans": true,
+        "enable_default_selling_plan_widget": true,
+        "media_gallery_style": "slider",
+        "media_slider_size_desktop": 70,
+        "media_slider_size_mobile": 80,
+        "media_gallery_position": "left",
+        "enable_alt": true,
+        "enable_variant_images": false,
+        "enable_zoom": false,
+        "zoom_level": "scale-[1.5]",
+        "media_color_scheme": "color__bg-body color__text",
+        "media_border": "outline--width color__outline-divider-1",
+        "media_ratio": "aspect-[1/1]",
+        "media_object_sizing": "cover",
+        "enable_ratio": true,
+        "spacing_top": 10,
+        "spacing_bottom": 0,
+        "color_scheme": "color__bg-body",
+        "layout_column_width": 40,
+        "enable_margin": true
+      }
+    },
+    "1649436653425ff0fe": {
+      "type": "recommendations-slider",
+      "settings": {
+        "intent": "related",
+        "products_count": 10,
+        "heading": "You may also like",
+        "content": "",
+        "spacing_top": 100,
+        "spacing_bottom": 100,
+        "color_scheme": "color__bg-body",
+        "color_border": "color__border-divider-1",
+        "style_border": "border--t-width",
+        "style_size": "md:w-[25%] w-8/12",
+        "card_width_mobile": 8,
+        "card_width_desktop": 3,
+        "layout_x_alignment": "justify-between",
+        "enable_margin": true,
+        "enable_split": false,
+        "visibility": ""
+      }
+    },
+    "1649436645dda33170": {
+      "type": "recent-slider",
+      "settings": {
+        "heading": "Recently viewed",
+        "content": "",
+        "spacing_top": 100,
+        "spacing_bottom": 100,
+        "color_scheme": "color__bg-body",
+        "color_border": "color__border-divider-1",
+        "style_border": "border--t-width",
+        "card_width_mobile": 8,
+        "card_width_desktop": 3,
+        "layout_x_alignment": "justify-between",
+        "enable_margin": true,
+        "enable_split": false,
+        "visibility": ""
+      }
+    }
+  },
+  "order": [
+    "1638995507af787164",
+    "1649436653425ff0fe",
+    "1649436645dda33170"
+  ]
+}

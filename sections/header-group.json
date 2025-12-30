@@ -1,0 +1,74 @@
+{
+  "type": "header",
+  "name": "Header group",
+  "sections": {
+    "theme_announcement": {
+      "type": "theme__announcement",
+      "blocks": {
+        "announcement_z8GqMR": {
+          "type": "announcement",
+          "settings": {
+            "content": "<p>Same Day Delivery</p>"
+          }
+        }
+      },
+      "block_order": [
+        "announcement_z8GqMR"
+      ],
+      "custom_css": [
+
+      ],
+      "settings": {
+        "announcement_delay": 15,
+        "color_scheme": "color__bg-secondary color__secondary",
+        "layout_alignment": "center",
+        "enable_margin": true,
+        "visibility": ""
+      }
+    },
+    "theme_header": {
+      "type": "theme__header",
+      "blocks": {
+        "button_XnBygi": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop now",
+            "button_url": "",
+            "color_button": "btn"
+          }
+        }
+      },
+      "block_order": [
+        "button_XnBygi"
+      ],
+      "custom_css": [
+
+      ],
+      "settings": {
+        "dropdown_links": "",
+
+        "logo_desktop_height": 26,
+        "logo_mobile_height": 14,
+        "enable_logo_on_desktop": false,
+        "bar_default_color_scheme": "color__bg-body color__text",
+        "bar_default_color_border": "color__border-divider-1",
+        "bar_button_search_type": "desktop",
+        "bar_button_cart_type": "text",
+        "bar_button_login_type": "text",
+        "bar_button_menu_type_desktop": "icon",
+        "bar_button_menu_type_mobile": "icon",
+        "bar_capitilization": "",
+        "bar_font": "type__body",
+        "bar_link_as_button": true,
+        "enable_margin": true,
+        "dropdown_color_scheme": "color__bg-body !color__text",
+        "dropdown_color_border": "color__border-divider-1",
+        "visibility": ""
+      }
+    }
+  },
+  "order": [
+    "theme_announcement",
+    "theme_header"
+  ]
+}
